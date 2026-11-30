@@ -1,0 +1,347 @@
+#===============================================================================
+# Created using the Atomic Simulation Environment (ASE)
+
+# Mon Jan 26 14:57:31 2026
+
+#=======================================================
+lattice_vector 11.3398678506796795 0.0000000000000000 0.0000000000000000 
+lattice_vector 5.6699339253398398 9.8206136342470405 0.0000000000000000 
+lattice_vector 0.0000000000000000 0.0000000000000000 33.5179266565044003 
+atom_frac 0.0000000000000000 0.0000000000000000 0.0000000000000000 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2500000000000000 0.2500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2500000000000000 0.5000000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0000000000000000 0.2500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333333333333332 0.3333333333333336 0.0690597857016868 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0833333333333332 0.0833333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0833333333333332 0.3333333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333333333333331 0.0833333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1666666666666669 0.1666666666666663 0.1381195714033736 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4166666666666669 0.4166666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4166666666666669 0.1666666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1666666666666668 0.4166666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac -0.0000004781189035 0.4999994899078004 0.2075226503443565 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2499214055632615 0.2499212445960257 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2499207573087020 0.5001576749482893 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0001577520003786 0.2499204833771856 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333328769524009 0.3333330653290961 0.2764551615824670 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0825336337330547 0.0825313932731224 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0825303324533604 0.3349387273177574 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3349391525398673 0.0825287555917692 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1659551572106283 0.1659528764534981 0.3452137929453125 Pt
+    initial_moment         1.000000
+atom_frac 0.4156325580158368 0.4156044514947760 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.4156299557875142 0.1687633975136033 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.1687729449992873 0.4156116204009997 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac -0.0000428143275406 0.5000251635506587 0.4140997711837847 Pt
+    initial_moment         1.000000
+atom_frac 0.2508261072795095 0.2508055605907170 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.2508205444334905 0.4983674789916124 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.0005623428075501 0.2499860823039023 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.3333327366845300 0.3333353840729791 0.4838366799952784 Pt
+    initial_moment         1.000000
+atom_frac 0.0831184573725227 0.0830939592937451 0.4810931570076729 Pt
+    initial_moment         1.000000
+atom_frac 0.0836264014663808 0.3317845166720209 0.4806137097442121 Pt
+    initial_moment         1.000000
+atom_frac 0.3317896104673978 0.0836131759585275 0.4806098477691759 Pt
+    initial_moment         1.000000
+atom_frac 0.0000000000000000 0.5000000000000000 0.0000000000000000 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2500000000000001 0.7500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2500000000000000 1.0000000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac -0.0000000000000000 0.7500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333333333333331 0.8333333333333337 0.0690597857016868 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0833333333333332 0.5833333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0833333333333331 0.8333333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333333333333332 0.5833333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1666666666666669 0.6666666666666663 0.1381195714033736 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4166666666666663 0.9166666666666673 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4166666666666668 0.6666666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1666666666666664 0.9166666666666673 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac -0.0000005093125607 0.9999994104992491 0.2075226503443565 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2499212336123008 0.7499215127338599 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.2499209066869631 1.0001571077798508 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0001574910926230 0.7499209678103317 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3333328772928948 0.8333327903546616 0.2764551615824670 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0825320750023349 0.5825331252426492 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.0825299231638058 0.8349385690208955 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.3349381863538252 0.5825306541214379 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.1659536789496230 0.6680928713126815 0.3452137929453125 Pt
+    initial_moment         1.000000
+atom_frac 0.4158395995129144 0.9157833605480692 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.4158437514449245 0.6683796533904819 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.1688358945707768 0.9155893346525384 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.0000006835752262 0.9999960964950814 0.4140997711837847 Pt
+    initial_moment         1.000000
+atom_frac 0.2499913314732796 0.7494520708863351 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.2499968703321550 1.0005560264151869 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.0005486611940452 0.7494596068173375 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.3338003435571104 0.8330952817873138 0.4808148886204306 Pt
+    initial_moment         1.000000
+atom_frac 0.0836205835227549 0.5846069024610003 0.4806095824724197 Pt
+    initial_moment         1.000000
+atom_frac 0.0831113367105206 0.8337755462391213 0.4810899307053115 Pt
+    initial_moment         1.000000
+atom_frac 0.3317791238422634 0.5846005785836629 0.4806076047391409 Pt
+    initial_moment         1.000000
+atom_frac 0.5000000000000000 0.0000000000000000 0.0000000000000000 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7500000000000000 0.2500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7500000000000000 0.5000000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5000000000000000 0.2500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333333333333331 0.3333333333333336 0.0690597857016868 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5833333333333333 0.0833333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5833333333333331 0.3333333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333333333333331 0.0833333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6666666666666669 0.1666666666666663 0.1381195714033736 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.9166666666666669 0.4166666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.9166666666666669 0.1666666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6666666666666669 0.4166666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4999994278697763 0.4999995202972690 0.2075226503443565 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7499213629704811 0.2499210837910396 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7499206893304953 0.5001578245507842 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5001574195993189 0.2499208244778433 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333330526080625 0.3333330129936383 0.2764551615824670 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5825326662024103 0.0825316881821075 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5825292230913628 0.3349386597786285 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8349390810793199 0.0825284824540417 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6680929715174636 0.1659524027566681 0.3452137929453125 Pt
+    initial_moment         1.000000
+atom_frac 0.9157731968550639 0.4158340186190186 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.9155728059122213 0.1688429702104439 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.6683889569229179 0.4158265300924721 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.5000216720115139 0.5000183289275479 0.4140997711837847 Pt
+    initial_moment         1.000000
+atom_frac 0.7494470212856114 0.2499866637594756 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.7500924154228074 0.4998122840191229 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.4983752880012061 0.2508074330467409 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.8331001586101331 0.3338025990355459 0.4808166198798805 Pt
+    initial_moment         1.000000
+atom_frac 0.5845985750884342 0.0836110118983315 0.4806044618058499 Pt
+    initial_moment         1.000000
+atom_frac 0.5845831228154865 0.3317864096684182 0.4806075702634039 Pt
+    initial_moment         1.000000
+atom_frac 0.8337881694820360 0.0830936914701896 0.4810903981317198 Pt
+    initial_moment         1.000000
+atom_frac 0.4999999999999999 0.5000000000000000 0.0000000000000000 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7500000000000000 0.7500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7500000000000001 1.0000000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5000000000000000 0.7500000000000000 0.0000000000000000 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333333333333333 0.8333333333333337 0.0690597857016868 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5833333333333333 0.5833333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5833333333333331 0.8333333333333337 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333333333333333 0.5833333333333336 0.0690597857016868 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6666666666666669 0.6666666666666663 0.1381195714033736 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.9166666666666664 0.9166666666666673 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.9166666666666669 0.6666666666666663 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6666666666666664 0.9166666666666673 0.1381195714033736 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.4999994087431324 0.9999994414032549 0.2075226503443565 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7499213484561632 0.7499214152327336 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.7499210246710457 1.0001572520241429 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5001572517463352 0.7499210478167162 0.2071134622827164 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8333330948100220 0.8333328320395833 0.2764551615824670 Cu
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5825315765494021 0.5825340056211992 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.5825294607368999 0.8349389587839706 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.8349385942083657 0.5825309271445573 0.2759881990583299 Au
+    constrain_relaxation .true.
+    initial_moment         1.000000
+atom_frac 0.6666690295448479 0.6666671877047653 0.3452137929453125 Pt
+    initial_moment         1.000000
+atom_frac 0.9155674552074372 0.9155926103241184 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.9157686622880247 0.6683934162599260 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.6683852864228836 0.9157871444803390 0.3449360031356148 Pt
+    initial_moment         1.000000
+atom_frac 0.5000258341702561 0.9999590351835942 0.4140997711837847 Pt
+    initial_moment         1.000000
+atom_frac 0.7500940299086065 0.7501045591920659 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.7494479928229417 1.0005540835608930 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.4998121751903866 0.7500960076906561 0.4136011761088776 Pt
+    initial_moment         1.000000
+atom_frac 0.8331096302504432 0.8330970985579307 0.4808116019397012 Pt
+    initial_moment         1.000000
+atom_frac 0.5834747170560923 0.5834920739953118 0.4808399766248771 Pt
+    initial_moment         1.000000
+atom_frac 0.5834886319658749 0.8330359915079973 0.4808388504519897 Pt
+    initial_moment         1.000000
+atom_frac 0.8330347609724945 0.5834942604585789 0.4808419040394440 Pt
+    initial_moment         1.000000
+atom_frac 0.3333379318757969 0.3333287569518943 0.5299332888436253 H
+    initial_moment         1.000000
